@@ -1,25 +1,25 @@
 class Acc < Formula
   desc "Deterministic change control for code written by AI coding agents. Checks each change for independent human approval and emits SARIF and in-toto statements."
   homepage "https://github.com/noru-tech/agent-change-control"
-  version "0.7.0"
+  version "0.8.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/noru-tech/agent-change-control/releases/download/v0.7.0/agent-change-control-aarch64-apple-darwin.tar.xz"
-      sha256 "d42243961968dafcd79e589e106fa0335e4146ed82ba1080fd750906846c33de"
+      url "https://github.com/noru-tech/agent-change-control/releases/download/v0.8.0/agent-change-control-aarch64-apple-darwin.tar.xz"
+      sha256 "7dab715522bd49fd1d2b1d73845be2b0d09fa5f554ebda79c00daeaa227d0b6e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/noru-tech/agent-change-control/releases/download/v0.7.0/agent-change-control-x86_64-apple-darwin.tar.xz"
-      sha256 "7399ec82e54b003c130107eafa6078d06037b631283a121a450463880779817a"
+      url "https://github.com/noru-tech/agent-change-control/releases/download/v0.8.0/agent-change-control-x86_64-apple-darwin.tar.xz"
+      sha256 "b643cbd9f6d401cfa4b8d0342984c413ff241e10d4bc08b5e7e32c7281c7f81a"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/noru-tech/agent-change-control/releases/download/v0.7.0/agent-change-control-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "4dc1aac932ad453f62f35dd7d546eaf4851cad6728effa4c67a1c7ffad63c5b3"
+      url "https://github.com/noru-tech/agent-change-control/releases/download/v0.8.0/agent-change-control-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "27593e488619021dfc4d3a1a14c4f4df1713dec08dfb2f562e0658239bc85f25"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/noru-tech/agent-change-control/releases/download/v0.7.0/agent-change-control-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "a6637de897235bec9419e7676b6454d03d1703e14f0c3625657a5632009a2ee6"
+      url "https://github.com/noru-tech/agent-change-control/releases/download/v0.8.0/agent-change-control-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "6775565a1ce608793139de10a8ef57279f6b05225a32218b84b80591fd30559d"
     end
   end
   license "MIT"
