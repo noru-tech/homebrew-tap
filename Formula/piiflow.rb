@@ -1,25 +1,25 @@
 class Piiflow < Formula
   desc "Deterministic, offline static analysis of where personal data goes: logs, third-party SDKs, LLM providers and outbound HTTP. Cited file:line flow paths, SARIF, canonical JSON and Fides egress."
   homepage "https://github.com/noru-tech/privacy-flow"
-  version "0.5.0"
+  version "0.5.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/noru-tech/privacy-flow/releases/download/v0.5.0/privacy-flow-aarch64-apple-darwin.tar.xz"
-      sha256 "1036600bb33a0f507b3715327d6f113e1ad8578df45546afbff98d437aca5178"
+      url "https://github.com/noru-tech/privacy-flow/releases/download/v0.5.1/privacy-flow-aarch64-apple-darwin.tar.xz"
+      sha256 "55ffbf1c3f32cab613f1179559af6969c4690a100d5e9caa682dfcdc4c73285f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/noru-tech/privacy-flow/releases/download/v0.5.0/privacy-flow-x86_64-apple-darwin.tar.xz"
-      sha256 "c6b9209cc64b23acc2d42145ec8ee841bf90e4e371463582c97a8ce67eff4d92"
+      url "https://github.com/noru-tech/privacy-flow/releases/download/v0.5.1/privacy-flow-x86_64-apple-darwin.tar.xz"
+      sha256 "a7633b57447a743cf08dbe93db3f729069b73d3921d2c9a8cab2833df4c485a6"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/noru-tech/privacy-flow/releases/download/v0.5.0/privacy-flow-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "5056b14de95ec1d476f319e3c426673e440648f78176ed1fc3f0811945dd580e"
+      url "https://github.com/noru-tech/privacy-flow/releases/download/v0.5.1/privacy-flow-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "e1ca57b7c1c053aa5bc16251d4f0b0fc84628751a10f1cf15858dc6da322c43c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/noru-tech/privacy-flow/releases/download/v0.5.0/privacy-flow-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "52041814cc5df8c7077665be2d8f0a1fa31860b376eea8fed253e8a53a6d8ddb"
+      url "https://github.com/noru-tech/privacy-flow/releases/download/v0.5.1/privacy-flow-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "947ce69640a6c5510235c82c36149e46d50bd39215836bea85deae4e441d2828"
     end
   end
   license "MIT"
