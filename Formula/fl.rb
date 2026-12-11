@@ -1,25 +1,25 @@
 class Fl < Formula
   desc "Rust CLI for Fideslang privacy taxonomies and Fides manifests. Browse, validate, merge, convert and graph data maps offline."
   homepage "https://github.com/noru-tech/fideslang-tools"
-  version "0.2.0"
+  version "0.2.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/noru-tech/fideslang-tools/releases/download/v0.2.0/fideslang-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "45f42b87b5554ed87cbc19c351c4f2b269e64f673a9897b3c537e301019e93e8"
+      url "https://github.com/noru-tech/fideslang-tools/releases/download/v0.2.1/fideslang-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "accbe6313b2b802f584328c672542dfc252ee1d9d1cf7b39226b86803450f7c8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/noru-tech/fideslang-tools/releases/download/v0.2.0/fideslang-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "324d6ddcd40629b1a052b145fc819b78eac1a35184946d960e4831a04b82e978"
+      url "https://github.com/noru-tech/fideslang-tools/releases/download/v0.2.1/fideslang-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "a2b1ec50832bdfa6e1f19108c5cff765f87aa22512bc196bd0703644fcb64570"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/noru-tech/fideslang-tools/releases/download/v0.2.0/fideslang-cli-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "a597420ee8d064622fc052429c315f100aa374adce7d5d2a0cab939e5580d230"
+      url "https://github.com/noru-tech/fideslang-tools/releases/download/v0.2.1/fideslang-cli-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "d1d91760eeda628263fdaaa07dc03f2cb6dcd9ce4278ea9f3a10af282e8512c6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/noru-tech/fideslang-tools/releases/download/v0.2.0/fideslang-cli-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "b49bce1904465f096e0451e7e692d81151068cd5b00950a50bbd63cb8739e24b"
+      url "https://github.com/noru-tech/fideslang-tools/releases/download/v0.2.1/fideslang-cli-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "c3c2d17e1b90739e0a4c450cb1cb42566cb6ba9484c6dfdc6293ea6e0fc4df6c"
     end
   end
   license "MIT"
