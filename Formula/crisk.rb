@@ -1,25 +1,25 @@
 class Crisk < Formula
   desc "Deterministic change risk tiers from changed paths, a sensitivity map and declared facts, as an in-toto predicate."
   homepage "https://github.com/noru-tech/change-risk"
-  version "0.3.0"
+  version "0.3.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/noru-tech/change-risk/releases/download/v0.3.0/change-risk-aarch64-apple-darwin.tar.xz"
-      sha256 "430c03e16d5599b6003de913f8348ceadab97b8d6e4cdd14c480c7c9db259a58"
+      url "https://github.com/noru-tech/change-risk/releases/download/v0.3.1/change-risk-aarch64-apple-darwin.tar.xz"
+      sha256 "d8abcb96500d433b616e015ea318e397d76b1d6cf5a72b770ee4f8632fa2f62b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/noru-tech/change-risk/releases/download/v0.3.0/change-risk-x86_64-apple-darwin.tar.xz"
-      sha256 "5acf7b30c323ae4020c4000b7b44ab11ce564c930afe3becb19a16d4fce1690b"
+      url "https://github.com/noru-tech/change-risk/releases/download/v0.3.1/change-risk-x86_64-apple-darwin.tar.xz"
+      sha256 "979b4825fc239c41f16ee1d468f116f0940a2fec40f9d23924f1524b5b00f0ad"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/noru-tech/change-risk/releases/download/v0.3.0/change-risk-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "13b01845781b65b9c98d8ed30d1f848fa013c39e48f5c3b54397572426939c13"
+      url "https://github.com/noru-tech/change-risk/releases/download/v0.3.1/change-risk-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "ebb0f5e8480219312a669cb492e555780a68c95ac5fa10a27404b93052ff4d8c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/noru-tech/change-risk/releases/download/v0.3.0/change-risk-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "d52dda4a9f3af447ff8054185ec2939e77d8d280d44b65b6df5ec0b80d8142ff"
+      url "https://github.com/noru-tech/change-risk/releases/download/v0.3.1/change-risk-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "9cd55130aeba2179d15c4aaf48e5c2ada7ea2a4843ed4b2de6fdbeb931da924f"
     end
   end
   license "MIT"
