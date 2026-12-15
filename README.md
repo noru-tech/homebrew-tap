@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/homebrew-tap-logo.png" alt="homebrew-tap logo" width="480">
+</p>
+
 # noru-tech/homebrew-tap
 
 Homebrew formulas for Noru's command-line tools: acc, crisk, piiflow and fl.
